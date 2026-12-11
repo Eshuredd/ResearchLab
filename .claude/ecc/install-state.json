@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "ecc.install.v1",
+  "installedAt": "2026-12-07T17:38:02.901Z",
+  "target": {
+    "id": "claude-project",
+    "target": "claude-project",
+    "kind": "project",
+    "root": "/Users/mac/Documents/HackathonLab/.claude",
+    "installStatePath": "/Users/mac/Documents/HackathonLab/.claude/ecc/install-state.json"
+  },
+  "request": {
+    "profile": null,
+    "modules": [],
+    "includeComponents": [
+      "skill:market-research",
+      "skill:product-lens"
+    ],
+    "excludeComponents": [],
+    "legacyLanguages": [],
+    "legacyMode": false,
+    "hookConsent": "declined"
+  },
+  "resolution": {
+    "selectedModules": [
+      "skill-market-research",
+      "skill-product-lens"
+    ],
+    "skippedModules": []
+  },
+  "source": {
+    "repoVersion": "2.2.3",
+    "repoCommit": null,
+    "manifestVersion": 1
+  },
+  "operations": [
+    {
+      "kind": "copy-file",
+      "moduleId": "skill-market-research",
+      "sourcePath": "/Users/mac/.npm/_npx/75937596e609f96e/node_modules/ecc-universal/skills/market-research/SKILL.md",
+      "sourceRelativePath": "skills/market-research/SKILL.md",
+      "destinationPath": "/Users/mac/Documents/HackathonLab/.claude/skills/market-research/SKILL.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "8cfc36dc8a93476d092115f3fc70c631dcab14fcd6e04371160fc4fb29547800"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "skill-product-lens",
+      "sourcePath": "/Users/mac/.npm/_npx/75937596e609f96e/node_modules/ecc-universal/skills/product-lens/SKILL.md",
+      "sourceRelativePath": "skills/product-lens/SKILL.md",
+      "destinationPath": "/Users/mac/Documents/HackathonLab/.claude/skills/product-lens/SKILL.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "58b82c847304b0c4fbf456c1f4ae9205f3733e011f8cbdeed30687f111a098c6"
+    }
+  ]
+}
