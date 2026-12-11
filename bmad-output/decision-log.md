@@ -19,6 +19,19 @@ or delete past entries — supersede them with a new entry that references the o
 
 ---
 
+### 2026-12-11 — Workspace generalised to any hackathon
+- **Decision:** HackathonLab is now a reusable ideation workspace for any event.
+  Event facts moved out of `project-context.md` into `hackathons/<slug>/brief.md`;
+  Bharat Builds Winter Hacks became the first entry, `hackathons/bharat-builds-winter-hacks/`.
+- **Rationale:** The builder enters several hackathons with different formats
+  (code builds, agent builds, written challenges). One constitution plus per-event
+  briefs avoids re-scaffolding and stops one event's constraints leaking into another.
+- **Changes:** added CLAUDE.md, a per-event template, and skills hackathon-intake,
+  idea-generation, prior-art-check, idea-scoring, feasibility-spike, judge-lens.
+  Removed market-research (aimed at market sizing and investor research).
+- **Made by:** builder with Claude
+- **Supersedes:** scope of 2026-12-07 entry (track choice still stands)
+
 ### 2026-12-07 — Track selected: quick-flow
 - **Decision:** Initialized this project on the **quick-flow** track.
 - **Rationale:** Solo builder, no features defined yet; work is research &
